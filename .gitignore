@@ -1,0 +1,25 @@
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local database files
+*.mdf
+*.ldf
+
+# User-specific settings
+appsettings.Development.json
